@@ -1,6 +1,6 @@
 {
  "space_id": "7592104357470981323",
- "generated": "2026-11-19T00:54:17+08:00",
+ "generated": "2026-12-03T12:50:16+08:00",
  "nodes": [
   {
    "node_token": "YrlvwdFYDiSEalkRU7Vc3BkfnBt",
@@ -2103,6 +2103,16 @@
    "parent": "FGHZwn89ri9f7EkTxO5cCdhCnym"
   },
   {
+   "node_token": "N8KjwnqpBiJTw9kz2kVc2POlngh",
+   "obj_token": "W9yzdmnGBoFn3qx0Sq1cQ8qincg",
+   "type": "docx",
+   "title": "关于亚马逊广告模型和智能决策平台--遇见下一代运营模式",
+   "path": "III 亚马逊广告/关于亚马逊广告模型和智能决策平台--遇见下一代运营模式.md",
+   "obj_edit_time": "1796027174",
+   "depth": 1,
+   "parent": "FGHZwn89ri9f7EkTxO5cCdhCnym"
+  },
+  {
    "node_token": "TckTwWj8FimRNDkEanHcA7Gan0K",
    "obj_token": "TOrQdELkSoQ2ZfxrIE9cohdnn5b",
    "type": "docx",
@@ -2248,7 +2258,7 @@
    "type": "docx",
    "title": "《完整的亚马逊运营SOP》",
    "path": "IV Rufus 亚马逊prompt广告/《完整的亚马逊运营SOP》.md",
-   "obj_edit_time": "1765724944",
+   "obj_edit_time": "1795748364",
    "depth": 1,
    "parent": "TckTwWj8FimRNDkEanHcA7Gan0K"
   },

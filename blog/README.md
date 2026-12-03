@@ -81,8 +81,11 @@
 - 2026-08-18 [关于你，有哪些有趣的小事？谢谢大家的支持！谢谢](general/2026-08-18-7.md)
 - 2026-08-18 [欢迎来到 天机跨境论坛！:wave:](general/2026-08-18-5.md)
 
-## 亚马逊VC (24)
+## 亚马逊VC (27)
 
+- 2026-12-01 [Taishanvpn Review: Fast, Private Browsing + Invite Bonus](amazon-vc/2026-12-01-taishanvpn-review-fast-private-browsing-invite-bonus.md)
+- 2026-12-01 [Proxmint Invite Guide: Earn Rewards as an Agent and Inviter](amazon-vc/2026-12-01-proxmint-invite-guide-earn-rewards-as-an-agent-and-inviter.md)
+- 2026-11-30 [Taishan VPN Registration and Setup Guide for New Users](amazon-vc/2026-11-30-taishan-vpn-registration-and-setup-guide-for-new-users.md)
 - 2026-11-25 [FAQ: 请教下大家, 大陆主体的vc账后, 意大利站点后台不允许向亚马逊收税点吗?这个怎么解决?](amazon-vc/2026-11-25-faq-vc.md)
 - 2026-11-05 [做亚马逊vc的一些想法 心得--自然位悬停](amazon-vc/2026-11-05-vc.md)
 - 2026-11-02 [亚马逊运营日记之一个相对正常的爆款链接拆解](amazon-vc/2026-11-02-130.md)
