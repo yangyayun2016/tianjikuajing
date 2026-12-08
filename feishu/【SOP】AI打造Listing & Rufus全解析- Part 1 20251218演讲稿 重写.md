@@ -3,7 +3,7 @@ title: "【SOP】AI打造Listing & Rufus全解析- Part 1 20251218演讲稿 重�
 feishu_url: https://my.feishu.cn/wiki/PIPPw1ySgi1Yw2ktPebcB1SFnkg
 obj_type: docx
 obj_token: MSYOdn0tRoSW1AxLOF3cnORFn4f
-updated: 2026-03-20T16:40:21+08:00
+updated: 2026-12-05T17:06:21+08:00
 ---
 
 # 【SOP】AI打造Listing & Rufus全解析- Part 1 20251218演讲稿 重写
@@ -171,7 +171,7 @@ updated: 2026-03-20T16:40:21+08:00
 
 > 数据怎么抓：不需要自己去抓
 
-> 飞书链接： [跨境数据飞轮：用 Capalyze AI从数据采集到洞察 ](https://yiritongfeng.feishu.cn/wiki/Ffkvw62wAitWaDkHGhEcLeOenMb?from=from_copylink)密码：31p7#296
+> 飞书链接： [跨境数据飞轮：用 Capalyze AI从数据采集到洞察 ](https://yiritongfeng.feishu.cn/wiki/Ffkvw62wAitWaDkHGhEcLeOenMb?from=from_copylink)密码：[REDACTED]
 
 > https://capalyze.ai/chat/1970727686054105103
 
@@ -836,7 +836,7 @@ https://www.wearesellers.com/question/59783 ，安克创新图片规范
 
 飞书链接： [10min搞定视频脚本-AI电商视频（番外篇）](https://xcnve4pgxeoh.feishu.cn/docx/MgjpdZznNoNHnfxIq75cU24fnhf)
 
-密码：653D791&
+密码：[REDACTED]
 
 **如何AI做视频：见番外二：AI图片+视频**
 
@@ -1125,9 +1125,7 @@ Rufus 能否仅基于 Listing 中的明确文本或属性，给出确定、不�
 
 > **正在筹备ing，大家持续关注**
 
-> 🔗 原文链接： [⁣⁢⁣⁣⁡【SOP】AI打造Listing & Rufus全解析](https://yiritongfeng.feishu.cn/wiki/Yc2Uw6EYKiGrdgkwawGcrpWTnsg)
-
-> ⏰
+> 🔗
 
 ![](assets/%E3%80%90SOP%E3%80%91AI%E6%89%93%E9%80%A0Listing%20%26%20Rufus%E5%85%A8%E8%A7%A3%E6%9E%90-%20Part%201%2020251218%E6%BC%94%E8%AE%B2%E7%A8%BF%20%E9%87%8D%E5%86%99_O7cSbWgJvo.jpg)
 

@@ -1,6 +1,6 @@
 {
  "space_id": "7592104357470981323",
- "generated": "2026-12-03T12:50:16+08:00",
+ "generated": "2026-12-08T13:51:49+08:00",
  "nodes": [
   {
    "node_token": "YrlvwdFYDiSEalkRU7Vc3BkfnBt",
@@ -5468,7 +5468,7 @@
    "type": "docx",
    "title": "【SOP】AI打造Listing & Rufus全解析- Part 1 20251218演讲稿 重写",
    "path": "【SOP】AI打造Listing & Rufus全解析- Part 1 20251218演讲稿 重写.md",
-   "obj_edit_time": "1773996021",
+   "obj_edit_time": "1796461581",
    "depth": 0,
    "parent": null
   },
@@ -5509,6 +5509,416 @@
    "title": "2篇新品推广计划SOP 亚马逊-新品推广计划全链路SOP-附流程图.docx",
    "path": "2篇新品推广计划SOP 亚马逊-新品推广计划全链路SOP-附流程图.docx",
    "obj_edit_time": "1785203255",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "PsXgwD2UXi238bkVnO7ccDMcngg",
+   "obj_token": "DjDmdkSV6oN72qxBpsxcD2oFnYc",
+   "type": "docx",
+   "title": "2026年爆款逻辑与VOC战略洞察 notebook重要资料dino",
+   "path": "2026年爆款逻辑与VOC战略洞察 notebook重要资料dino.md",
+   "obj_edit_time": "1796478116",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "SSNLwlMZliqGkhk1hOWcaLALn0H",
+   "obj_token": "VRjvdVPZwohBkhx0IoOcdLdin5n",
+   "type": "docx",
+   "title": "2026年爆款逻辑与VOC战略洞察 notebook",
+   "path": "2026年爆款逻辑与VOC战略洞察 notebook.md",
+   "obj_edit_time": "1796477816",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "W72YwdtVEixVXCkKcc3ckvJPnng",
+   "obj_token": "FoFzdQN3xoexxKxqiKRcItfznBf",
+   "type": "docx",
+   "title": "亚马逊选品与AI数据系统方案讨论-智能纪要：孙文磊聊天 2026年5月22日",
+   "path": "亚马逊选品与AI数据系统方案讨论-智能纪要：孙文磊聊天 2026年5月22日.md",
+   "obj_edit_time": "1781791840",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "UB4RwccqPiqLn7kguKEcxOZCn1f",
+   "obj_token": "ORfgdGZsboXgmAxRqc7cVZ5ln1c",
+   "type": "docx",
+   "title": "【SOP】AI打造Listing & Rufus全解析- Part 3",
+   "path": "【SOP】AI打造Listing & Rufus全解析- Part 3.md",
+   "obj_edit_time": "1796461513",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "LqEjwbYv5iOWlGkNOwucCo9Anwh",
+   "obj_token": "E43AdpNKFoj9KWxTydycjhLLnFb",
+   "type": "docx",
+   "title": "【SOP】AI打造Listing & Rufus全解析- Part 1",
+   "path": "【SOP】AI打造Listing & Rufus全解析- Part 1.md",
+   "obj_edit_time": "1796461403",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "TeL4wro6ziR3ZTk9kNKcTLgEnBg",
+   "obj_token": "TAh8b9TGjayGkcsr2rCcIXLZneh",
+   "type": "bitable",
+   "title": "魔家智创全链接数据管理平台 副本亚运测试",
+   "path": "魔家智创全链接数据管理平台 副本亚运测试.xlsx",
+   "obj_edit_time": "1794556773",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "AZ90w5Y5bi63HOkxBTCcKYJDn4Y",
+   "obj_token": "XqfTdpm8xoX3YtxkuGCcNi3Ln6c",
+   "type": "docx",
+   "title": "【先看】Dino AI VOC 产品指南",
+   "path": "【先看】Dino AI VOC 产品指南.md",
+   "obj_edit_time": "1775015275",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "Yjdrwd8UEiKgS0kf7YkcJnlKn3f",
+   "obj_token": "BxIJdIPpfoafGqxj4B2cwLA5nwb",
+   "type": "docx",
+   "title": "全自动亚马逊跨境电商选品系统",
+   "path": "全自动亚马逊跨境电商选品系统.md",
+   "obj_edit_time": "1776225590",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "KszxwfaBSiBRarku69CcvpbBnDc",
+   "obj_token": "JC7RbkoDwmsIIxnuyBxcXlQonSh",
+   "type": "mindnote",
+   "title": "天机研究院  广告表现指标ACOS",
+   "path": null,
+   "obj_edit_time": "1775143926",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "WYUawnb43itBHtk1I34cvdTenIe",
+   "obj_token": "EmYmdknuOo5MKUxJVHYcyix2nwf",
+   "type": "docx",
+   "title": "画板文档-用飞书做一个电商SaaS",
+   "path": "画板文档-用飞书做一个电商SaaS.md",
+   "obj_edit_time": "1782725028",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "O80NwSXYdic9j5kf48Hc0F7BnGe",
+   "obj_token": "L3rtdjZJxosZz0x0N6Qc5il1nub",
+   "type": "docx",
+   "title": "遇到差评如何安全的删除-",
+   "path": "遇到差评如何安全的删除-.md",
+   "obj_edit_time": "1784169819",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "Kkz1wuuX3iRT7YkWRhBcsiVinle",
+   "obj_token": "BYegdrooloWHqjxPgYbcJOu8nQe",
+   "type": "docx",
+   "title": "亚马逊1星rating删除技巧，申请删差评模板-ASIN  遇到差评如何安全的删除-飞书文档",
+   "path": "亚马逊1星rating删除技巧，申请删差评模板-ASIN  遇到差评如何安全的删除-飞书文档.md",
+   "obj_edit_time": "1788314455",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "Szibw3RT0ikIgck4yIwcqsO5nhe",
+   "obj_token": "I7xrdAAZfo1G0xxLieucP9QCneb",
+   "type": "docx",
+   "title": "申请删差评模板-ASIN",
+   "path": "申请删差评模板-ASIN.md",
+   "obj_edit_time": "1788314424",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "C0mjwDM3jiXeDckbRSZcaIwXn7f",
+   "obj_token": "IMwCddE01oiD4oxojZBcowOOnLh",
+   "type": "docx",
+   "title": "全自动亚马逊跨境电商选品系统",
+   "path": "全自动亚马逊跨境电商选品系统_2.md",
+   "obj_edit_time": "1775142348",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "Fh2Mwx02ZiWMGdk1XLscOpdsnSb",
+   "obj_token": "B30GdCxHWoqppUxUYdjcb8WMnUb",
+   "type": "docx",
+   "title": "VC + SC运营端流程梳理",
+   "path": "VC + SC运营端流程梳理.md",
+   "obj_edit_time": "1733745880",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "SvtGw9VDIipJ7zkcXcMc1g4AnWe",
+   "obj_token": "A4grbpXJQmv8PgnmcqdcKJE9nJe",
+   "type": "mindnote",
+   "title": "亚马逊A9算法：知其然必知其所以然Algorithm LIST (1)",
+   "path": null,
+   "obj_edit_time": "1787214462",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "DPWxwVwphiBoemkUisOc8HbcnSh",
+   "obj_token": "RK3NbLo7topEL0x3UBXcSH2anBh",
+   "type": "file",
+   "title": "亚马逊A9算法：知其然必知其所以然Algorithm LIST (1).xmind",
+   "path": "亚马逊A9算法：知其然必知其所以然Algorithm LIST (1).xmind",
+   "obj_edit_time": "1691563109",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "MuU0wIuT2i0MfQkIQsacLSavnRh",
+   "obj_token": "Lo1ldbBqUoXBDPx5phxcuICUnKW",
+   "type": "docx",
+   "title": "亚马逊VC账号学习计划项目启动报告（2026年8月）",
+   "path": "亚马逊VC账号学习计划项目启动报告（2026年8月）.md",
+   "obj_edit_time": "1786691581",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "CVAbwsPEAijlpNkYJqzcwS8An7b",
+   "obj_token": "R0qhdo5ykodHxfxbUSYcMH1MnNb",
+   "type": "docx",
+   "title": "文字记录：孙文磊聊天 2026年5月22日",
+   "path": "文字记录：孙文磊聊天 2026年5月22日.md",
+   "obj_edit_time": "1779423315",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "XFYOwLlH7iQH5SkHvvAcIFI6nsg",
+   "obj_token": "NpR8bLvnyo8IPHxaoAVc26LSn6g",
+   "type": "file",
+   "title": "ai_industry_digest.md",
+   "path": "ai_industry_digest.md",
+   "obj_edit_time": "1779784016",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "BTsXwQPn2i0Y3IkFlabcbf0nn0c",
+   "obj_token": "R1BsbWaL0oJOLWxnDArcn0Xfnnd",
+   "type": "file",
+   "title": "2026年5月AI行业动态摘要.md",
+   "path": "2026年5月AI行业动态摘要.md",
+   "obj_edit_time": "1779776873",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "HjVAwszOfip8VmkG9RCcJ0POnyp",
+   "obj_token": "VGisbqDrgoqwqox6vnjcde63nZd",
+   "type": "file",
+   "title": "2026-AI-行业动态摘要.md",
+   "path": "2026-AI-行业动态摘要.md",
+   "obj_edit_time": "1779762487",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "UJQYwFehZi8vlQkwgbacQhNKnhc",
+   "obj_token": "RMnzbj66momLF8xO9FccEtgSnlh",
+   "type": "file",
+   "title": "ai_industry_digest.md",
+   "path": "ai_industry_digest.md_2.md",
+   "obj_edit_time": "1779780475",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "UYZuw3WsIiYdCYk6xOMcrlGnnOW",
+   "obj_token": "L3iwbqyZRoF4ZkxivLoc7J98nj7",
+   "type": "file",
+   "title": "ai_industry_digest.md",
+   "path": "ai_industry_digest.md_3.md",
+   "obj_edit_time": "1779773200",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "F4wdwsKqyioyLHkXoB1cdIX7nOg",
+   "obj_token": "GIMnbbYaZoenVixkXuAcnxTknlb",
+   "type": "file",
+   "title": "ai_industry_digest.md",
+   "path": "ai_industry_digest.md_4.md",
+   "obj_edit_time": "1779758906",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "T5R1wTJL0idRQ3kXtOIcOb0Pnfb",
+   "obj_token": "ZPpTbWf7HowVkdxSWIBcSBZrnub",
+   "type": "file",
+   "title": "AI_行业动态摘要_2026年5月25日.md",
+   "path": "AI_行业动态摘要_2026年5月25日.md",
+   "obj_edit_time": "1779708518",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "OnPhweuHxiD4P4k0eLXcKevNnwf",
+   "obj_token": "RMP1bZs8LoEQNgxTjytc7DaznNd",
+   "type": "file",
+   "title": "AI_industry_digest_20260525.md",
+   "path": "AI_industry_digest_20260525.md",
+   "obj_edit_time": "1779704887",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "BpGbwuFpEiKPo6knuH7cZTaunhd",
+   "obj_token": "SWxPbPMPtoVCWLxNddbcT1mEnHc",
+   "type": "file",
+   "title": "2026年5月AI行业动态摘要.md",
+   "path": "2026年5月AI行业动态摘要.md_2.md",
+   "obj_edit_time": "1779701225",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "O2SPw0GzHiK5Znk304pc5EVDnCb",
+   "obj_token": "AyxxbJUaGo2JGqxuaC6cv7l9nPg",
+   "type": "file",
+   "title": "AI行业动态摘要_2026-05-25.md",
+   "path": "AI行业动态摘要_2026-05-25.md",
+   "obj_edit_time": "1779697723",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "MdpFwXEORiH2yukmDrmcJ2Y6n8c",
+   "obj_token": "DybobQf7To6Ql6xAlUscC100nwh",
+   "type": "file",
+   "title": "AI_行业动态摘要_2026-05-25.md",
+   "path": "AI_行业动态摘要_2026-05-25.md",
+   "obj_edit_time": "1779694098",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "Sp0QwhY5jiMuRzkyQk1cdWhLnQe",
+   "obj_token": "MjQOdSI4AoN2MkxW832cpTt2nB1",
+   "type": "docx",
+   "title": "亚马逊广告全阶运营-基础",
+   "path": "亚马逊广告全阶运营-基础.md",
+   "obj_edit_time": "1779432278",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "ZWTRwQ2vLi3S8PkdWNRcPuOcnlU",
+   "obj_token": "RUMzbVXJLaLoEmsNT1dcn9TPn9f",
+   "type": "bitable",
+   "title": "【八爪鱼】免费跨境电商 VOC 分析",
+   "path": "【八爪鱼】免费跨境电商 VOC 分析.xlsx",
+   "obj_edit_time": "1779333203",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "Ml5MweEbni3lIHkL3vGcbGHIncc",
+   "obj_token": "Y9TObIu9fo85iux4w1kcjsYmn3c",
+   "type": "file",
+   "title": "AI行业动态摘要_2026年5月22日.md",
+   "path": "AI行业动态摘要_2026年5月22日.md",
+   "obj_edit_time": "1779424092",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "OQwywD4HNiITGxkXqPBcztxGnGb",
+   "obj_token": "Z1oWblTfMoFuIfx9SmfcLJXynib",
+   "type": "file",
+   "title": "2026年5月AI行业动态摘要.md",
+   "path": "2026年5月AI行业动态摘要.md_3.md",
+   "obj_edit_time": "1779427596",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "FxHrwTM5zisZBDkSgKwcMUsRn9N",
+   "obj_token": "MOiVbvVDQoVxMdx6XsycovSknne",
+   "type": "file",
+   "title": "AI_industry_digest_2026_05_22.md",
+   "path": "AI_industry_digest_2026_05_22.md",
+   "obj_edit_time": "1779431218",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "Kli5wujgXin422kM6ikcSll5nLk",
+   "obj_token": "Ck1xdrx7coNEXXxLTb7ctA3tn11",
+   "type": "docx",
+   "title": "亚运AI电商商业化生意做一个系统Tool — 产品需求文档（PRD）做一个AI 软件产品，一个操作系统 LinSee 灵犀系统搭建,AI开品的智能决策平台",
+   "path": "亚运AI电商商业化生意做一个系统Tool — 产品需求文档（PRD）做一个AI 软件产品，一个操作系统 LinSee 灵犀系统搭建,AI开品的智能决策平台.md",
+   "obj_edit_time": "1777975698",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "Xot3wHgk3i03pMkVhJlc6GUznHh",
+   "obj_token": "RIwldkEOroulHmxsUrYcLLstntV",
+   "type": "docx",
+   "title": "广告系统使用帮助文档对标ERP",
+   "path": "广告系统使用帮助文档对标ERP.md",
+   "obj_edit_time": "1773754690",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "Klu5wXfYpihNppk103Rco34bn1f",
+   "obj_token": "ZDKvbRtxMaW22qstMSzcbI2Bnzg",
+   "type": "bitable",
+   "title": "【八爪鱼】免费跨境电商 VOC 分析",
+   "path": "【八爪鱼】免费跨境电商 VOC 分析_2.xlsx",
+   "obj_edit_time": "1776644726",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "IPA7wTHQUi90Takl5qyc7tAInUE",
+   "obj_token": "CMjXbEIXOaH9ZGsfxFNc2UcsnFd",
+   "type": "bitable",
+   "title": "魔家智创全链接数据管理平台 副本",
+   "path": "魔家智创全链接数据管理平台 副本.xlsx",
+   "obj_edit_time": "1776825417",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "CK78wocjqi5zkek2DPbctZXqnLg",
+   "obj_token": "ONxNb51Kaaqf42sPF7FcO8x7nZc",
+   "type": "bitable",
+   "title": "魔家智创全链接数据管理平台",
+   "path": "魔家智创全链接数据管理平台.xlsx",
+   "obj_edit_time": "1776825758",
+   "depth": 0,
+   "parent": null
+  },
+  {
+   "node_token": "OJiKwo58CiLoCwkbOeWcN08knrh",
+   "obj_token": "UuKRbIxMMalhsNsoVc2chcX3n1B",
+   "type": "bitable",
+   "title": "促销优惠到期自动提醒 模板",
+   "path": "促销优惠到期自动提醒 模板.xlsx",
+   "obj_edit_time": "1763086979",
    "depth": 0,
    "parent": null
   }
