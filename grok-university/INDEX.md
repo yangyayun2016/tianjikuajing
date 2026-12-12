@@ -83,7 +83,7 @@ Drafts only under skill-drafts/<skill-id>/SKILL.md. Not installed via UpdateSkil
 | 72 | Grok Bot for Marketing (`grok-bot-for-marketing`) | 16. Quiz | 无 skill：该测验为需登录的考核，公开材料无题干，故不编造内容、不做成 skill | `lessons/grok-bot-for-marketing/16-quiz.md` |
 | 73 | Grok Build for Admins (`grok-build-for-admins`) | 1. Watch the recording | `grok-u-build-admins-recording` | `mirror-sections/088-watch-the-recording.md` |
 | 74 | Grok Build for Admins (`grok-build-for-admins`) | 2. Session notes | `grok-u-build-admins-session-notes` | `mirror-sections/089-session-notes.md` |
-| 75 | Introduction to Grok Bot (`introduction-to-grok-bot`) | 1. Meet Grok Bot | `grok-u-create-a-focused-bot` | `lessons/introduction-to-grok-bot/01-meet-grok-bot.md` |
+| 75 | Introduction to Grok Bot (`introduction-to-grok-bot`) | 1. Meet Grok Bot | `grok-u-meet-grok-bot` | `lessons/introduction-to-grok-bot/01-meet-grok-bot.md` |
 | 76 | Introduction to Grok Bot (`introduction-to-grok-bot`) | 2. Set up your primary bot | `grok-u-set-up-your-primary-bot` | `lessons/introduction-to-grok-bot/02-set-up-your-primary-bot.md` |
 | 77 | Introduction to Grok Bot (`introduction-to-grok-bot`) | 3. Decide when to use a focused bot | `grok-u-decide-when-to-use-a-focused-bot` | `lessons/introduction-to-grok-bot/03-decide-when-to-use-a-focused-bot.md` |
 | 78 | Introduction to Grok Bot (`introduction-to-grok-bot`) | 4. Create a focused bot | `grok-u-create-a-focused-bot` | `lessons/introduction-to-grok-bot/04-create-a-focused-bot.md` |
