@@ -1,0 +1,254 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/amazon-selection-research-report/schema.json",
+  "title": "AmazonSelectionResearchReportInput",
+  "description": "Normalized input for the 26-sheet 综合维度市场调研 workbook. Missing optional sections are allowed; the builder marks them 「源数据不足」 and never invents numbers.",
+  "type": "object",
+  "required": [
+    "meta"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": [
+        "product_name_zh",
+        "marketplace",
+        "report_date"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "product_name_zh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "product_name_en": {
+          "type": "string"
+        },
+        "marketplace": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Amazon marketplace code, default US"
+        },
+        "report_date": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Report date in Asia/Shanghai unless timezone is set"
+        },
+        "timezone": {
+          "type": "string",
+          "default": "Asia/Shanghai"
+        },
+        "report_id": {
+          "type": "string"
+        },
+        "category_scope": {
+          "type": "string"
+        },
+        "keywords": {
+          "type": [
+            "array",
+            "string"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "asins": {
+          "type": [
+            "array",
+            "string"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "keyword_root": {
+          "type": "string"
+        },
+        "time_window": {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "string"
+            },
+            "end": {
+              "type": "string"
+            }
+          }
+        },
+        "complementary": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "product_name_zh": {
+              "type": "string"
+            },
+            "product_name_en": {
+              "type": "string"
+            },
+            "archive_sheet_suffix": {
+              "type": "string"
+            }
+          }
+        },
+        "sop_is_decision_gate": {
+          "type": "boolean",
+          "default": false
+        },
+        "sources": {
+          "type": "array"
+        },
+        "example": {
+          "type": "boolean",
+          "description": "Must be true for fixture/sample files"
+        },
+        "example_disclaimer": {
+          "type": "string"
+        }
+      }
+    },
+    "cover": {
+      "type": "object"
+    },
+    "toc": {
+      "type": [
+        "object",
+        "array"
+      ]
+    },
+    "market_background": {
+      "type": "object"
+    },
+    "google_trends": {
+      "type": "object"
+    },
+    "keywords": {
+      "type": "object"
+    },
+    "top200": {
+      "type": [
+        "object",
+        "array"
+      ]
+    },
+    "top100_tags": {
+      "type": [
+        "object",
+        "array"
+      ]
+    },
+    "market_dashboard": {
+      "type": "object"
+    },
+    "competitors": {
+      "type": "object"
+    },
+    "qa_rv": {
+      "type": "object"
+    },
+    "profit": {
+      "type": [
+        "object",
+        "array"
+      ]
+    },
+    "roi": {
+      "type": [
+        "object",
+        "array"
+      ]
+    },
+    "suppliers": {
+      "type": [
+        "object",
+        "array"
+      ]
+    },
+    "spec": {
+      "type": "object"
+    },
+    "approval": {
+      "type": "object"
+    },
+    "launch": {
+      "type": "object"
+    },
+    "compliance": {
+      "type": "object"
+    },
+    "product_types": {
+      "type": "object"
+    },
+    "params": {
+      "type": "object"
+    },
+    "price_1688": {
+      "type": "object"
+    },
+    "opportunities": {
+      "type": "object"
+    },
+    "compare": {
+      "type": [
+        "object",
+        "array"
+      ]
+    },
+    "sop_gates": {
+      "type": [
+        "object",
+        "array"
+      ]
+    },
+    "checklist": {
+      "type": "object"
+    },
+    "voc_def": {
+      "type": "object"
+    },
+    "complementary_archive": {
+      "type": [
+        "object",
+        "array"
+      ]
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": [
+          "object",
+          "string"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "source_type": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "used_for": {
+            "type": "string"
+          },
+          "retrieved_at": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "attachments": {
+      "type": "array"
+    },
+    "adapter_gaps": {
+      "type": "array"
+    }
+  }
+}

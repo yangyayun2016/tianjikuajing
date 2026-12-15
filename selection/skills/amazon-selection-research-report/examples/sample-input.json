@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "example": true,
+    "example_disclaimer": "EXAMPLE / fixture data only. Fake ASINs such as B0EXAMPLE01. Not live customer or listing data. Do not treat these numbers as a real market study.",
+    "product_name_zh": "示例产品甲",
+    "product_name_en": "Example Product Alpha",
+    "marketplace": "US",
+    "report_date": "2026-12-04",
+    "timezone": "Asia/Shanghai",
+    "report_id": "EX-20261204",
+    "category_scope": "示例类型A、示例类型B（虚构）",
+    "keywords": [
+      "example product alpha",
+      "example gadget"
+    ],
+    "asins": [
+      "B0EXAMPLE01",
+      "B0EXAMPLE02"
+    ],
+    "keyword_root": "example product",
+    "time_window": {
+      "start": "2026-01-01",
+      "end": "2026-11-30"
+    },
+    "complementary": {
+      "enabled": true,
+      "product_name_zh": "示例互补品类乙",
+      "product_name_en": "Example Complementary Beta"
+    },
+    "sop_is_decision_gate": false
+  },
+  "cover": {
+    "reading_notes": [
+      "本文件为技能包示例输入，所有 ASIN、搜索量与价格均为虚构，仅用于演示版式与构建流程。",
+      "真实项目必须替换为本项目已核对的数据；缺失处保留「源数据不足」。"
+    ]
+  },
+  "market_background": {
+    "macro": {
+      "rows": [],
+      "gap_reason": "示例未提供宏观指标"
+    },
+    "industry_metrics": {
+      "rows": [
+        {
+          "indicator": "示例细分类月搜索量（虚构）",
+          "scope": "关键词 example product alpha（示例口径，非 ABA 原表）",
+          "value": 1280,
+          "unit": "次/月",
+          "source": "EXAMPLE fixture",
+          "notes": "虚构数字，仅用于演示填写。"
+        }
+      ]
+    },
+    "seller_tiers": {
+      "rows": []
+    }
+  },
+  "keywords": {
+    "primary": {
+      "rows": [
+        {
+          "keyword": "example product alpha",
+          "translation": "示例产品甲",
+          "monthly_search_volume": 1280,
+          "monthly_purchase_volume": 32,
+          "source": "EXAMPLE fixture",
+          "notes": "虚构；同时给出搜索量与购买量，构建器可测算购买率"
+        },
+        {
+          "keyword": "example gadget",
+          "translation": "示例配件",
+          "monthly_search_volume": 560,
+          "source": "EXAMPLE fixture",
+          "notes": "虚构；未给购买量，购买率必须为源数据不足"
+        }
+      ]
+    },
+    "complementary": {
+      "rows": [
+        {
+          "keyword": "example complementary beta",
+          "translation": "示例互补品类乙",
+          "monthly_search_volume": 210,
+          "source": "EXAMPLE fixture（互补，不得与主体合计）"
+        }
+      ]
+    }
+  },
+  "top200": {
+    "rows": [
+      {
+        "asin": "B0EXAMPLE01",
+        "brand": "ExampleBrand",
+        "title": "Example Product Alpha 12V (FIXTURE)",
+        "price": 19.99,
+        "stars": 4.2,
+        "reviews": 88,
+        "source": "EXAMPLE fixture"
+      }
+    ]
+  },
+  "competitors": {
+    "asin_matrix": {
+      "rows": [
+        {
+          "asin": "B0EXAMPLE01",
+          "brand": "ExampleBrand",
+          "title": "Example Product Alpha 12V (FIXTURE)",
+          "price": 19.99,
+          "stars": 4.2,
+          "reviews": 88,
+          "source": "EXAMPLE fixture"
+        },
+        {
+          "asin": "B0EXAMPLE02",
+          "brand": "DemoCo",
+          "title": "Demo Gadget Mini (FIXTURE)",
+          "price": 24.5,
+          "source": "EXAMPLE fixture"
+        }
+      ]
+    }
+  },
+  "qa_rv": {
+    "return_rates": {
+      "rows": [],
+      "gap_reason": "示例未提供退货率"
+    },
+    "pain_points": {
+      "rows": [
+        {
+          "product_type": "示例类型A",
+          "pain": "示例痛点：说明书不清晰（虚构）",
+          "category": "说明/体验",
+          "opportunity": "示例机会：图示化说明书（非已立项方案）",
+          "source": "EXAMPLE fixture"
+        }
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "source_id": "example-fixture",
+      "source_type": "example",
+      "name": "examples/sample-input.json",
+      "used_for": "演示：③ / top200 / ⑥ / ① 部分字段",
+      "retrieved_at": "2026-12-04",
+      "notes": "FIXTURE ONLY"
+    }
+  ]
+}

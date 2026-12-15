@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "example": true,
+    "example_disclaimer": "Meta-only fixture for missing-data tests. No market numbers are supplied.",
+    "product_name_zh": "（待填写品名）",
+    "product_name_en": "",
+    "marketplace": "US",
+    "report_date": "2026-12-04",
+    "timezone": "Asia/Shanghai",
+    "report_id": "",
+    "sop_is_decision_gate": false
+  },
+  "provenance": []
+}

@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "example": true,
+    "example_disclaimer": "Partial SIF-like fixture. Fake ASINs and volumes only.",
+    "product_name_zh": "示例产品甲",
+    "product_name_en": "Example Product Alpha",
+    "marketplace": "US",
+    "report_date": "2026-12-04",
+    "timezone": "Asia/Shanghai",
+    "report_id": "EX-SIF-001",
+    "keywords": [
+      "example product alpha"
+    ],
+    "asins": [
+      "B0EXAMPLE01"
+    ],
+    "sop_is_decision_gate": false
+  },
+  "keywords": {
+    "primary": {
+      "rows": [
+        {
+          "keyword": "example product alpha",
+          "translation": "示例产品甲",
+          "monthly_search_volume": 1280,
+          "monthly_purchase_volume": 32,
+          "aba_rank": 42,
+          "source": "user-sif:market_get_keyword_history (EXAMPLE fixture)",
+          "notes": "模拟 SIF 历史序列最后一期"
+        }
+      ],
+      "status": "partial"
+    }
+  },
+  "top200": {
+    "rows": [
+      {
+        "asin": "B0EXAMPLE01",
+        "brand": "ExampleBrand",
+        "title": "Example Product Alpha 12V (FIXTURE)",
+        "price": 19.99,
+        "stars": 4.2,
+        "reviews": 88,
+        "bsr": 12345,
+        "first_available": "2024-05-01",
+        "source": "user-sif:market_get_asin_profile (EXAMPLE fixture)"
+      }
+    ],
+    "status": "partial"
+  },
+  "top100_tags": {
+    "rows": [
+      {
+        "asin": "B0EXAMPLE01",
+        "brand": "ExampleBrand",
+        "stars": 4.2,
+        "reviews": 88,
+        "source": "user-sif:market_get_asin_profile (EXAMPLE fixture)"
+      }
+    ],
+    "status": "partial"
+  },
+  "market_dashboard": {
+    "metrics": {
+      "rows": [
+        {
+          "indicator": "市场集中度",
+          "scope": "词根 example product（user-sif 宏观判断，EXAMPLE）",
+          "value": "示例值-高集中（非真实口径）",
+          "unit": "",
+          "source": "user-sif:market_get_keyword_root_competitors (EXAMPLE fixture)",
+          "notes": "此处用文本而非自造百分比，避免把演示值误认为真实 CR"
+        }
+      ]
+    }
+  },
+  "competitors": {
+    "asin_matrix": {
+      "rows": [
+        {
+          "asin": "B0EXAMPLE01",
+          "brand": "ExampleBrand",
+          "title": "Example Product Alpha 12V (FIXTURE)",
+          "price": 19.99,
+          "stars": 4.2,
+          "reviews": 88,
+          "bsr": 12345,
+          "first_available": "2024-05-01",
+          "ad_structure": "spCampaignCount=3；sbCampaignCount=1",
+          "source": "user-sif (EXAMPLE fixture)"
+        }
+      ]
+    }
+  },
+  "profit": {
+    "rows": [
+      {
+        "item": "采购成本（$）",
+        "value": 6.4,
+        "unit": "USD",
+        "hint": "SIF 采购成本上限反推（EXAMPLE）",
+        "source": "user-sif:market_estimate_profit_threshold (EXAMPLE fixture)",
+        "notes": "仅演示部分填写；其它利润科目应为源数据不足"
+      }
+    ],
+    "status": "partial"
+  },
+  "provenance": [
+    {
+      "source_id": "user-sif:example",
+      "source_type": "mcp:user-sif",
+      "name": "partial SIF-like fixture",
+      "used_for": "③ / top200 / ④ / ⑤ / ⑥ / ⑧（部分字段）",
+      "notes": "FIXTURE ONLY — not a live MCP pull"
+    }
+  ]
+}
