@@ -1,7 +1,8 @@
 # 天机跨境博客文章索引
 
-## 亚马逊AI (19)
+## 亚马逊AI (20)
 
+- 2026-12-16 [跨境卖家如何搭建自己的ai底座，谈谈ai未来的趋势](amazon-ai/2026-12-16-169.md)
 - 2026-11-23 [LangGraph 快速入门实战指南：从图工作流到多 Agent 协作](amazon-ai/2026-11-23-langgraph-quick-start.md)
 - 2026-11-19 [读《用 Airflow 编排 AI 流水线》：AI 原型怎样变成可编排的流水线](amazon-ai/2026-11-19-orchestrating-ai-pipelines-with-airflow.md)
 - 2026-11-06 [向 @poteto 学验证分层：形式化再好，也证不了「没 bug」](amazon-ai/2026-11-06-poteto-formal-methods-verification.md)
